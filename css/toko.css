@@ -1,0 +1,179 @@
+.body {
+    margin: 0;
+    padding: 0;
+}
+
+.navigation {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background: whitesmoke;
+    padding-left: 45px;
+    padding-right: 45px;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.banner-promo img {
+    display: block;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 50px;
+}
+
+.catalog {
+    margin-top: 70px;
+    width: 80%;
+    margin-right: auto;
+    margin-left: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    padding: 15px;
+    border: 1px solid #ccc;
+    width: fit-content;
+    border-radius: 15px;
+}
+
+.btn-buy {
+     padding: 10px;
+     border: none;
+     color: cadetblue;
+     font-size: 17px;
+     border-radius: 10px;
+     background-color:#1e1d31 ;   
+}
+
+.toolbar-catalog {
+    width: 80%;
+    margin-top: 70px;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.search input {
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+}
+
+.search button {
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+    color:darkcyan;
+    background-color: #0c6d6d8c;
+}
+
+.toolbar-catalog h3 {
+    font-size: 24px;
+}
+
+.category-catalog {
+    margin-bottom: 20px;
+}
+
+
+.catagory-catalog .group {
+    display: flex;
+    gap: 10px;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.catagory-catalog .group .active {
+    background-color: #008f30d7;
+    color: #ffffff;
+    border: none;
+}
+
+.catagory-catalog .group span {
+      border:  1px solid #193182;
+      padding: 10px;
+      border-radius: 20px;
+}
+
+.catalog-merk {
+    margin-top: 60px;
+    margin-bottom: 50px;
+}
+
+.catalog-merk h3 {
+    font-size: 24px;
+    text-align: center;
+}
+
+.catalog-merk .group {
+      display: flex;
+      justify-content:center;
+      gap: 20px;
+}
+
+.catalog-merk .group span {
+    text-align: center;
+    width: 150px;
+    padding: 40px;
+    border-radius: 20px;
+    background-color: #028;
+    font-size: 24px;
+}
+
+.footer {
+    background-color: #201;
+    text-align: center;
+    padding: 20px;
+    position: static;
+    bottom: 0;
+}
+
+.cart {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 70px;
+    background-color: #029912;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.title-cart {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.cart-list {    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cart-item-product, .cart-item-price, .fa-trash {
+    font-size: 28px;
+}

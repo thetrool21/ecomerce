@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keranjang Saya</title>
+    <link rel="stylesheet" href="css/toko.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+         <div class="navigation">
+            <div class="nav-logo">
+                <h2>TOKOKU</h2>
+            </div>
+            <div class="nav-menu">
+                <ul class="nav-list">
+                    <li>Beranda</li>
+                    <li>Produk</li>
+                    <li>Promo</li>
+                    <li>Keranjang Saya</li>
+                </ul>
+            </div>
+            <div class="nav-profile">
+                <img src="https:/picsum.photos/200/200" alt="profie"/>
+                <h3 class="nav-profile-name">Muhammad Ifan Pratama</h3>
+            </div>
+        </div>
+
+        <div class="cart">
+            <h3 class="title-cart">Keranjang Saya</h3>
+            <div class="cart-list">
+                <img src="https://picsum.photos/200/200" alt="product" class="cart-item-image"/>
+                <h4 class="cart-item-product">(kosong)</h4>
+                <h4 class="cart-item-price">$1.999.000.00</h4>
+                <i class="fas fa-trash"></i>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js" integrity="sha512-b+nQTCdtTBIRIbraqNEwsjB6UvL3UEMkXnhzd8awtCYh0Kcsjl9uEgwVFVbhoj3uu1DO1ZMacNvLoyJJiNfcvg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+        const cartitem = document.getElementsByClassName('cart-item-product');
+        const cartitemprice = document.getElementsByClassName('cart-item-price');
+        const item = localStorage.getItem('keranjang');
+        const price = localStorage.getItem('harga_produk');
+        cartitem[0].innerHTML = item;
+        cartitemprice[0].innerHTML = `$  ${price}`;
+    </script>
+</body>
+</html>
